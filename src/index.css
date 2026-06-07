@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* TFR军事战术风格配色 - 克制、理性 */
+  --bg-dark: #0a0c0e;
+  --bg-panel: #12151a;
+  --bg-card: #1a1e25;
+  --bg-input: #0f1218;
+  
+  /* 军事橄榄绿/棕褐 */
+  --olive: #8a9a6c;
+  --olive-dark: #5a6b48;
+  --olive-light: #a8b88c;
+  --khaki: #c4a87a;
+  --khaki-dim: #8a7a5a;
+  
+  /* 军事红（克制使用） */
+  --red: #c44040;
+  --red-dim: #8a2a2a;
+  
+  /* 文字 */
+  --text-primary: #d8dcc8;
+  --text-secondary: #8a8e78;
+  --text-muted: #5a5e52;
+  --text-label: #6a7060;
+  
+  /* 边框 */
+  --border: rgba(138, 154, 108, 0.15);
+  --border-active: rgba(138, 154, 108, 0.4);
+  --border-focus: rgba(138, 154, 108, 0.6);
+  
+  /* 状态色 */
+  --status-green: #6a9a5a;
+  --status-amber: #c4a44a;
+  --status-red: #c44040;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Consolas', 'Courier New', 'Source Code Pro', monospace;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0.3px;
+}
+
+/* 滚动条 - 美化版本 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(10, 12, 14, 0.5);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--olive-dark), var(--olive));
+  border-radius: 3px;
+  border: 1px solid rgba(10, 12, 14, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--olive), var(--olive-light));
+  box-shadow: 0 0 6px rgba(138, 154, 108, 0.3);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* 动画 */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}

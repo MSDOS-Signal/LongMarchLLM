@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E60012"/>
+      <stop offset="100%" stop-color="#FF4444"/>
+    </linearGradient>
+  </defs>
+  <polygon
+    points="50,5 63,35 95,38 72,60 78,93 50,75 22,93 28,60 5,38 37,35"
+    fill="url(#starGrad)"
+    filter="drop-shadow(0 0 8px rgba(230, 0, 18, 0.6))"
+  />
+</svg>
